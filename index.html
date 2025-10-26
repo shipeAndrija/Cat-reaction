@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Reaction time cat</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Rajdhani:wght@300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <!--    HEADER    -->
+        <div class="header">
+            Cognitive abilites reflected through cats initiative
+        </div>
+
+        <!--     TEST      -->
+            <div class = "dugme">
+
+                <div class="slicica">
+                    <img id="macka" src="macke/photo-1514888286974-6c03e2ca1dba.webp">
+                </div>
+                
+                <div class="glavni-tekst">
+                    Reaction time test 
+                </div>
+
+                <div class="instrukcije">
+                    See green -> click as fast as you can 
+                    Click anywhere to start.
+                </div>
+            </div>
+        
+        <!--     OPIS      -->
+        <div class ="donja-polovina">
+            <div class="prosek">
+                <p id = prosek-red>
+                    Play and see you avg reaction time here.
+                </p>
+                <p id = br-izmerenih>
+                    Times succeded: 0
+                </p>
+
+                <button id = "PLAY">
+                    PLAY: Which cat are you ?
+                </button>
+                <p id="zagrada">(Possible to practice without test)</p>
+                <hr>
+            
+            </div>
+
+            <div class="opis">
+
+                <div class="dropdown">
+
+                    <button class="dropbtn">&darr; Cat selection &darr;</button>
+
+                    <div class = "dropdown-content">
+
+                        <button id = "geralt-menu">
+                            <img class = "menu-pic" src="macke/sporamacka.jpg" >
+                            Geralt
+                        </button>
+
+                        <button id = "swag-menu">
+                            <img class = "menu-pic" src="macke/kulmacka.jpg">
+                            SwagZilla
+                        </button>
+
+                        <button id = "macatello-menu">
+                            <img class="menu-pic" src="macke/mackakornjaca.jpg">
+                            Moewtello
+                        </button>
+                    </div>
+                </div>
+
+                <div class ="opis-macaka">
+                    <div id = "tekstualni-opis">
+                    </div>
+
+                    <div id = "slika-opis">
+                        <img style = "max-width: 200px;"> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="skripta.js"></script>
+    </body>
+</html>
